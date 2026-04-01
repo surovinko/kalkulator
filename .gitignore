@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Node (če ga kasneje uporabiš)
+node_modules/
+
+# VS Code (optional)
+.vscode/
